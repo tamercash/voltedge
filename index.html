@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOLTEDGE - Electric Innovation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="particles" id="particles"></div>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo-nav">
+                <svg viewBox="0 0 110 130" width="40" height="40">
+                    <path stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round" d="M20 25 L55 105 L90 25"
+                        filter="drop-shadow(0 0 10px rgba(255, 255, 255, 0.5))" />
+                </svg>
+                <div class="brand-text">VOLTEDGE</div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-logo">
+                <svg viewBox="0 0 110 130" width="200" height="200">
+                    <path stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round" d="M20 25 L55 105 L90 25"
+                        filter="drop-shadow(0 0 20px rgba(255, 255, 255, 0.5))" />
+                </svg>
+            </div>
+            <h1 class="hero-title">VOLTEDGE</h1>
+            <p class="hero-subtitle">Premium Tech Accessories • PC Setup Essentials • Cable Management Solutions</p>
+            <a href="#products" class="cta-button">Shop Now</a>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <div class="product-categories">
+                <button class="category-btn active" data-category="all">All Products</button>
+                <button class="category-btn" data-category="cables">Cables</button>
+                <button class="category-btn" data-category="holders">Phone Holders</button>
+                <button class="category-btn" data-category="pc-setup">PC Setup</button>
+                <button class="category-btn" data-category="accessories">Accessories</button>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" data-category="cables">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <div class="cable-icon">🔌</div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">USB-C Fast Charging Cable</h3>
+                        <p class="product-description">Premium braided cable with 100W power delivery</p>
+                        <div class="product-price">$24.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (4.8)</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cables">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <div class="cable-icon">⚡</div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Lightning to USB Cable</h3>
+                        <p class="product-description">MFi certified with reinforced connectors</p>
+                        <div class="product-price">$19.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (4.9)</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cables">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <div class="cable-icon">🔗</div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">HDMI 4K Cable</h3>
+                        <p class="product-description">8K@60Hz support with high-speed ethernet</p>
+                        <div class="product-price">$29.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (4.7)</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="holders">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <div class="cable-icon">📱</div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Adjustable Desk Phone Stand</h3>
+                        <p class="product-description">Aluminum alloy with 360° rotation</p>
+                        <div class="product-price">$34.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (4.6)</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="holders">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <div class="cable-icon">🚗</div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Magnetic Car Phone Mount</h3>
+                        <p class="product-description">Strong magnetic hold with air vent clip</p>
+                        <div class="product-price">$22.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (4.8)</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="holders">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <div class="cable-icon">🔧</div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Flexible Gooseneck Phone Holder</h3>
+                        <p class="product-description">Clamp-on design for desks and bedside</p>
+                        <div class="product-price">$18.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐ (4.4)</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pc-setup">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <div class="cable-icon">🖥️</div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Dual Monitor Stand</h3>
+                        <p class="product-description">Heavy-duty steel with height adjustment</p>
+                        <div class="product-price">$89.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (4.9)</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pc-setup">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <div class="cable-icon">💡</div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">RGB LED Strip Kit</h3>
+                        <p class="product-description">16.4ft smart RGB with app control</p>
+                        <div class="product-price">$39.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (4.7)</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pc-setup">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <div class="cable-icon">🎧</div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Gaming Headset Stand</h3>
+                        <p class="product-description">Aluminum base with RGB lighting</p>
+                        <div class="product-price">$45.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐ (4.5)</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <div class="cable-icon">🔋</div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Wireless Power Bank</h3>
+                        <p class="product-description">20,000mAh with Qi wireless charging</p>
+                        <div class="product-price">$59.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (4.8)</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <div class="cable-icon">🖱️</div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Ergonomic Mouse Pad</h3>
+                        <p class="product-description">Memory foam wrist rest with smooth surface</p>
+                        <div class="product-price">$16.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐ (4.3)</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <div class="cable-icon">🔌</div>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">USB Hub 7-Port</h3>
+                        <p class="product-description">High-speed data transfer with individual switches</p>
+                        <div class="product-price">$27.99</div>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (4.6)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose VOLTEDGE</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📦</div>
+                    <h3 class="feature-title">Premium Quality</h3>
+                    <p class="feature-description">Carefully curated tech accessories made with premium materials for
+                        durability and performance.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3 class="feature-title">Fast Shipping</h3>
+                    <p class="feature-description">Free shipping on orders over $50 with 2-day delivery available for
+                        all products.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3 class="feature-title">1-Year Warranty</h3>
+                    <p class="feature-description">All products come with comprehensive warranty and hassle-free returns
+                        within 30 days.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Tech Accessories Perfected</h2>
+                    <p>VOLTEDGE specializes in premium tech accessories that enhance your digital lifestyle. From
+                        high-quality charging cables to innovative phone holders and complete PC setup solutions, we
+                        provide everything you need to optimize your workspace.</p>
+                    <p>Our products are designed with both functionality and aesthetics in mind, featuring durable
+                        materials, thoughtful engineering, and sleek designs that complement any setup.</p>
+                    <p>Experience the difference that quality makes with VOLTEDGE - where innovation meets reliability.
+                    </p>
+                </div>
+                <div class="about-visual"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2>Get In Touch</h2>
+                <p>Ready to experience the VOLTEDGE difference? Let's connect and explore how we can power your success.
+                </p>
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <svg viewBox="0 0 110 130" width="30" height="30">
+                    <path stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round" d="M20 25 L55 105 L90 25"
+                        filter="drop-shadow(0 0 10px rgba(255, 255, 255, 0.5))" />
+                </svg>
+                <div class="brand-text">VOLTEDGE</div>
+            </div>
+            <div class="footer-text">© 2025 VOLTEDGE. All rights reserved. Powered by innovation.</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
